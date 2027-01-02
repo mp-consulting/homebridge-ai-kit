@@ -1,7 +1,7 @@
 {
   "name": "@mp-consulting/homebridge-ai-core",
   "version": "2.2.0",
-  "description": "Slim AI core for Homebridge plugins \u2014 provider adapters (Anthropic, OpenAI, Gemini, OpenAI-compatible), secret redaction, prompts, Assistant features and the plugin settings UI routes. No MCP dependencies.",
+  "description": "Slim AI core for Homebridge plugins — provider adapters (Anthropic, OpenAI, Gemini, OpenAI-compatible), secret redaction, prompts, Assistant features and the plugin settings UI routes. No MCP dependencies.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -51,7 +51,7 @@
     "dist"
   ],
   "dependencies": {
-    "ajv": "^8.20.0"
+    "ajv": "^8.21.0"
   },
   "engines": {
     "node": "^22.10.0 || ^24.0.0 || ^26.0.0"
